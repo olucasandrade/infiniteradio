@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://infiniteradio.olucasandrade.com/sitemap.xml
